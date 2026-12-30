@@ -11,4 +11,8 @@ with open("auth.log", encoding="utf-8") as f:
 print("Failed logins:", count)
 
 for ip, n in ip_counts.items():
+<<<<<<< HEAD
     print(f"{ip}: {n}")
+=======
+    print(f"{ip}: {n}")
+>>>>>>> 1e9f8efca221c04ac18204c8c2ca7884ad4c09a8
