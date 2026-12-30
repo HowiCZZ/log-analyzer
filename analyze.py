@@ -12,3 +12,5 @@ print("Failed logins:", count)
 
 for ip, n in ip_counts.items():
     print(f"{ip}: {n}")
+    if n >= 5:
+        print(f"ALERT: {ip} may be brute forcing")
