@@ -17,7 +17,7 @@ ALERT: 203.0.113.5 may be brute forcing
 
 ## Limitations
 - The data in `auth.log` is fake, for practice only.
-- It counts all failures, not failures within a short time.
+- It alerts only when one IP fails 5 times within 5 minutes, so slower attacks are missed.
 
 ## What I learned
 - Read `auth.log` line by line with UTF-8 encoding, filter `"FAIL"` entries, and extract source IPs using string splitting.
